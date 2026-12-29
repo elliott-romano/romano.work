@@ -104,7 +104,7 @@ export const projects: Project[] = [
       v("/assets/index/variousFlora/variousFloraPoster.mp4", "Motion poster for social & digital displays", true),
       v("/assets/index/variousFlora/01.mp4", "Various Flora AR User Experience", true),
       img("/assets/index/variousFlora/DSCF3890 1.png", "Music for gardens tape cassette cover and recordings", "tape label", true),
-      img("/assets/index/variousFlora/vf_garden.png", "Music for gardens tape cassette cover and recordings", "garden with AR Targets"),
+      img("/assets/index/variousFlora/vf_garden.png", "Garden with AR targets", "garden with AR Targets"),
       img("/assets/index/variousFlora/DSCF3870.png", "Installation view of Various Flora", "garden with AR Targets"),
     ],
   },

@@ -73,7 +73,7 @@ export default function InfoPage() {
                 </div>
 
                 <div className="social-links">
-                  <a href="https://www.instagram.com/e_romno/" target="_blank" className="social-link">
+                  <a href="https://www.instagram.com/e_romano/" target="_blank" className="social-link">
                     <span>Instagram</span>{" "}
                     <span className="link-icon">↗</span>
                   </a>
