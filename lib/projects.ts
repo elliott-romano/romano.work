@@ -35,7 +35,7 @@ export const projects: Project[] = [
   {
     name: "Instrument MFA Thesis",
     description:
-      "Printed Manual and lecture/performance covering a 3-year inquiry into the creation of graphic instruments, and interactive tools for audio reactive typography and design.",
+      "Printed manual and lecture/performance covering a 3-year inquiry into the creation of graphic instruments, and interactive tools for audio reactive typography and design.",
     tags: "motion print",
     grid: false,
     media: [
@@ -47,7 +47,7 @@ export const projects: Project[] = [
   {
     name: "RISD CTC Visual Identity",
     description:
-      "Visual identity created for RISDs newest academic program since 1996. Inspired by historical logic diagrams, the system aims to continually express the relationships between computers, technology, & culture.",
+      "Visual identity created for RISD's newest academic program since 1996. Inspired by historical logic diagrams, the system aims to continually express the relationships between computers, technology, & culture.",
     tags: "identity motion",
     grid: true,
     media: [
@@ -86,7 +86,7 @@ export const projects: Project[] = [
   {
     name: "RISD Museum Digital Guide & Wayfinding",
     description:
-      "Redesign and reimagining of digital touchpoints throughout the RISD Museum. Created as a part of the RISD Museum Digital Initiatives team with Lucy Ngyuen Pham & Saatchi Metha",
+      "Redesign and reimagining of digital touchpoints throughout the RISD Museum. Created as a part of the RISD Museum Digital Initiatives team with Lucy Nguyen Pham & Saatchi Mehta.",
     tags: "product motion",
     grid: true,
     media: [
@@ -123,7 +123,7 @@ export const projects: Project[] = [
   {
     name: "LRAD Tactical Reader",
     description:
-      "Printed publication and 3D models inspired by tatical policing materials. Created as research output into militarized audio technologies.",
+      "Printed publication and 3D models inspired by tactical policing materials. Created as research output into militarized audio technologies.",
     tags: "typeface motion",
     grid: true,
     media: [
@@ -155,20 +155,20 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "YouthMode Revisited: Shanzai Optimism",
+    name: "YouthMode Revisited: Shanzhai Optimism",
     description:
-      "A revisiting of K-Hole's emblematic \"YouthMode\" trend report from 2013. Once slated as a report on freedom, Shanzai Optimism reflects a shift of reality in a new age of capitalism, and technological determinism: Sloptimism.",
+      "A revisiting of K-Hole's emblematic \"YouthMode\" trend report from 2013. Once slated as a report on freedom, Shanzhai Optimism reflects a shift of reality in a new age of capitalism, and technological determinism: Sloptimism.",
     tags: "motion AI",
     grid: true,
     media: [
-      img("/assets/index/yM/00_sO.png", "Shanzai Optimism Document", "printed PDF document", true),
+      img("/assets/index/yM/00_sO.png", "Shanzhai Optimism Document", "printed PDF document", true),
       v("/assets/index/yM/01_sO(comp).mp4", "Various Spreads as single page PDF document", true),
     ],
   },
   {
     name: "Chips Act Generative Tool",
     description:
-      "Created in response to the Chips & Science Act, this custom generative audio-visual tool generates and plays mictrochip and silicon forms in real-time.",
+      "Created in response to the Chips & Science Act, this custom generative audio-visual tool generates and plays microchip and silicon forms in real-time.",
     tags: "motion AI",
     grid: true,
     media: [
@@ -184,7 +184,7 @@ export const projects: Project[] = [
     grid: true,
     media: [
       v("/assets/index/hypermedia/Comp 1.mp4", "in app purchase advertisements", true),
-      v("/assets/index/hypermedia/hypermediaClipComp.mp4", "Excerpt from Hypermedia Profuct Reel", true),
+      v("/assets/index/hypermedia/hypermediaClipComp.mp4", "Excerpt from Hypermedia Product Reel", true),
     ],
   },
   // DigitalOcean is hidden on the live site. Its videos are in public/assets/index/digitalocean/.
